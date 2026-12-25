@@ -1,0 +1,22 @@
+# Build output (gerado automaticamente por `npm run build` / Vercel)
+dist/
+
+# Dependências e caches locais
+node_modules/
+.npm/
+.cache/
+_TEMP/
+
+# Vercel CLI
+.vercel/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Logs e arquivos de sistema
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

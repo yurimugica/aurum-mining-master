@@ -1,0 +1,54 @@
+:root {
+  /* Paleta AURUM MASTER — Preto Mineral, Grafite, Amarelo Industrial e Dourado */
+  --bg-obsidian: #07080a;
+  --bg-elevated: #0d1015;
+  --bg-graphite: #151921;
+  --bg-graphite-soft: #1d222c;
+
+  --line-subtle: rgba(243, 240, 234, 0.11);
+  --line-strong: rgba(243, 240, 234, 0.24);
+  --line-gold: rgba(226, 174, 54, 0.36);
+
+  --accent-industrial: #e2ae36;
+  --accent-gold: #c9a45c;
+  --accent-gold-bright: #ecd18e;
+  --accent-amber-glow: rgba(226, 174, 54, 0.14);
+
+  --ink-primary: #f3f0ea;
+  --ink-secondary: #bcc0c7;
+  --ink-muted: #868c98;
+  --ink-dark: #07080a;
+
+  --status-ok: #78b98e;
+  --status-err: #e37b68;
+
+  /* Tipografia com fontes web (display=swap) e fallback local de alta legibilidade */
+  --font-display: 'Montserrat', 'Liberation Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', 'Liberation Sans', 'DejaVu Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace;
+
+  /* Escala Monumental & Editorial */
+  --size-hero: clamp(2.35rem, 5.4vw, 5.15rem);
+  --size-h2: clamp(1.85rem, 3.5vw, 3.25rem);
+  --size-h3: clamp(1.25rem, 1.9vw, 1.65rem);
+  --size-lead: clamp(1.04rem, 1.3vw, 1.22rem);
+  --size-body: 0.98rem;
+  --size-micro: 0.72rem;
+
+  /* Layout */
+  --container-max: 1420px;
+  --gutter: clamp(1.2rem, 3.6vw, 3.5rem);
+  --header-h: 74px;
+  --section-py: clamp(4.5rem, 8.2vw, 8rem);
+  --radius: 2px;
+
+  /* Motion */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-ui: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --z-stage: 1;
+  --z-hud: 10;
+  --z-header: 40;
+  --z-drawer: 60;
+  --z-qa: 90;
+}

@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURUM MINING — Engenharia Mineral e Operações em Escala</title>
+    <meta
+      name="description"
+      content="AURUM MINING: experiência institucional cinematográfica com sequências sincronizadas ao scroll, continuidade operacional de lavra a céu aberto e engenharia mineral. Marca demonstrativa fictícia."
+    />
+    <meta name="theme-color" content="#07080A" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="AURUM MINING" />
+    <meta property="og:title" content="AURUM MINING — Força Mineral em Movimento Contínuo" />
+    <meta
+      property="og:description"
+      content="Experiência institucional cinematográfica com scrollytelling em duas sequências reais de mineração, engenharia operacional e transparência institucional."
+    />
+    <meta property="og:image" content="./og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Pá-carregadeira de mineração avançando em cava a céu aberto sob luz dourada de fim de tarde"
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AURUM MINING — Força Mineral em Movimento Contínuo" />
+    <meta
+      name="twitter:description"
+      content="Experiência institucional cinematográfica de engenharia mineral e operações em escala. Marca demonstrativa fictícia."
+    />
+    <meta name="twitter:image" content="./og-cover.jpg" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Tipografia web com fallback local imediato -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Pré-carregamento do pôster inicial (LCP) -->
+    <link rel="preload" as="image" href="./media/scene01-posters/poster-hero-desktop-1600.webp" media="(min-width: 769px)" />
+    <link rel="preload" as="image" href="./media/scene01-posters/poster-hero-mobile-800.webp" media="(max-width: 768px)" />
+    <link rel="stylesheet" href="./styles/master.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+    <!-- HEADER INSTITUCIONAL -->
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a href="#hero" class="brand" aria-label="AURUM MINING — Voltar ao início">
+          <svg width="34" height="34" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <polygon points="32,6 56,19.5 56,44.5 32,58 8,44.5 8,19.5" stroke="#E2AE36" stroke-width="2.4" />
+            <polygon points="32,15 47,45 40.5,45 32,27.5 23.5,45 17,45" fill="#F3F0EA" />
+            <rect x="25" y="38.5" width="14" height="3" fill="#E2AE36" />
+          </svg>
+          <span class="brand-wordmark">
+            <span class="brand-name">AURUM</span>
+            <span class="brand-sub">MINING</span>
+          </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a class="nav-link is-active" href="#hero">A Máquina</a></li>
+            <li><a class="nav-link" href="#operacao">Operação</a></li>
+            <li><a class="nav-link" href="#engenharia">Engenharia</a></li>
+            <li><a class="nav-link" href="#geologia">Geologia</a></li>
+            <li><a class="nav-link" href="#sustentabilidade">Sustentabilidade</a></li>
+            <li><a class="nav-link" href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-right">
+          <span class="scene-pill" data-scene-pill>CENA 01 // APROXIMAÇÃO</span>
+          <button
+            type="button"
+            class="menu-btn"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false"
+            aria-controls="drawer-mobile"
+            data-menu-toggle
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="global-progress" aria-hidden="true">
+        <div class="global-progress-fill" data-global-progress></div>
+      </div>
+    </header>
+
+    <!-- DRAWER MOBILE -->
+    <div class="drawer" id="drawer-mobile" hidden data-drawer>
+      <div class="drawer-backdrop" data-drawer-close></div>
+      <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Navegação mobile">
+        <div>
+          <div class="drawer-head">
+            <span class="mono mono--industrial">NAVEGAÇÃO</span>
+            <button type="button" class="icon-close" aria-label="Fechar menu" data-drawer-close>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="1.6" />
+              </svg>
+            </button>
+          </div>
+          <nav aria-label="Links mobile">
+            <ul class="drawer-nav">
+              <li><a href="#hero" data-drawer-close><span>01</span>A Máquina (Cena 01)</a></li>
+              <li><a href="#operacao" data-drawer-close><span>02</span>Operação &amp; Despejo (Cena 02)</a></li>
+              <li><a href="#engenharia" data-drawer-close><span>03</span>Engenharia Operacional</a></li>
+              <li><a href="#geologia" data-drawer-close><span>04</span>Geologia &amp; Valorização</a></li>
+              <li><a href="#sustentabilidade" data-drawer-close><span>05</span>Sustentabilidade</a></li>
+              <li><a href="#contato" data-drawer-close><span>06</span>Contato Institucional</a></li>
+            </ul>
+          </nav>
+        </div>
+        <p class="mono">AURUM MINING — MARCA DEMONSTRATIVA FICTÍCIA</p>
+      </div>
+    </div>
+
+    <main id="conteudo-principal">
+      <!-- 1. HERO CINEMATOGRÁFICO — CENA 01 (APROXIMAÇÃO) -->
+      <section class="cinema-track cinema-track--hero" id="hero" aria-labelledby="hero-title" data-scene-track="scene01">
+        <div class="cinema-sticky">
+          <div class="cinema-media-layer" data-scene-layer="scene01">
+            <picture>
+              <source media="(max-width: 768px)" srcset="./media/scene01-posters/poster-hero-mobile-800.webp" />
+              <img
+                class="cinema-poster"
+                src="./media/scene01-posters/poster-hero-desktop-1600.webp"
+                width="1600"
+                height="900"
+                alt="Pá-carregadeira pesada de mineração avançando por pista de cava a céu aberto ao pôr do sol"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+              />
+            </picture>
+            <canvas class="cinema-canvas" data-scene-canvas="scene01" aria-hidden="true"></canvas>
+            <div class="cinema-vignette" aria-hidden="true"></div>
+            <div class="cinema-gridlines" aria-hidden="true"></div>
+          </div>
+
+          <div class="container cinema-hud">
+            <div class="hud-top-bar">
+              <span class="mono mono--industrial">CENA 01 // CAVA A CÉU ABERTO</span>
+              <span class="demo-badge">MARCA DEMONSTRATIVA FICTÍCIA</span>
+            </div>
+
+            <div class="cinema-acts">
+              <div class="cinema-act is-active" data-scene01-act="0">
+                <h1 class="hero-title" id="hero-title">
+                  Força mineral em <em>movimento</em> contínuo.
+                </h1>
+                <p class="hero-subtitle">
+                  Operação de lavra a céu aberto conduzida com precisão técnica, escala industrial e
+                  disciplina operacional em cada ciclo de carga e transporte.
+                </p>
+                <div class="hero-cta-row">
+                  <a class="btn btn--primary" href="#operacao">
+                    <span>Avançar para operação</span>
+                    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" />
+                    </svg>
+                  </a>
+                  <a class="btn btn--outline" href="#contato">
+                    <span>Contato institucional</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="cinema-act" data-scene01-act="1">
+                <span class="mono mono--gold act-kicker">01.2 // ESCALA DE FRENTE DE LAVRA</span>
+                <h2 class="act-heading">Da distância das bancadas ao domínio do quadro.</h2>
+                <p class="act-copy">
+                  Equipamentos pesados de carregamento operam sobre pistas consolidadas em bancadas
+                  rochosas, conduzindo o minério fragmentado com estabilidade e visibilidade controlada.
+                </p>
+              </div>
+
+              <div class="cinema-act" data-scene01-act="2">
+                <span class="mono mono--industrial act-kicker">01.3 // CONTINUIDADE DE CICLO</span>
+                <h2 class="act-heading">Caçamba carregada. Transição para descarga.</h2>
+                <p class="act-copy">
+                  A aproximação frontal conduz diretamente à manobra lateral de redução de velocidade,
+                  elevação hidráulica e despejo do minério na etapa seguinte.
+                </p>
+              </div>
+            </div>
+
+            <div class="hud-bottom-bar">
+              <div class="hud-metrics">
+                <span class="mono mono--gold" data-scene-phase="scene01">ENTRADA NA CAVA</span>
+                <span class="mono" data-scene-counter="scene01">Q 01/96 • 0.00s</span>
+              </div>
+              <div class="scene-progress-rail" aria-hidden="true">
+                <div class="scene-progress-fill" data-scene-fill="scene01"></div>
+              </div>
+              <span class="mono">ROLE PARA CONTROLAR A CENA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mobile-scene-gallery" aria-label="Quadros-chave da Cena 01">
+          <figure class="mobile-scene-card">
+            <img
+              src="./media/scene01-posters/fallback-mobile-climax-960.webp"
+              width="960"
+              height="540"
+              alt="Enquadramento frontal da caçamba carregada de minério em aproximação"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>
+              <span class="mono mono--gold">CENA 01 // CLÍMAX FRONTAL</span> — Aproximação com caçamba
+              carregada sobre a pista de bancada.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- FAIXA EDITORIAL DE TRANSIÇÃO -->
+      <div class="scene-bridge" aria-label="Transição operacional entre Cena 01 e Cena 02">
+        <div class="container bridge-grid">
+          <div data-reveal>
+            <span class="mono mono--industrial">TRANSIÇÃO OPERACIONAL // CENA 01 → CENA 02</span>
+            <h2 class="section-heading" style="margin-top: 0.6rem; margin-bottom: 0;">
+              Continuidade real do ciclo de movimentação de minério.
+            </h2>
+          </div>
+          <div class="bridge-stats" data-reveal>
+            <div>
+              <span class="mono">ETAPA ANTERIOR</span>
+              <span class="bridge-stat-val">Aproximação</span>
+            </div>
+            <div>
+              <span class="mono">ETAPA ATUAL</span>
+              <span class="bridge-stat-val">Elevação &amp; Despejo</span>
+            </div>
+            <div>
+              <span class="mono">CONTROLE</span>
+              <span class="bridge-stat-val">Scroll Reversível</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. OPERAÇÃO E EQUIPAMENTOS — CENA 02 (ELEVAÇÃO & DESPEJO) -->
+      <section class="cinema-track cinema-track--scene02" id="operacao" aria-labelledby="operacao-title" data-scene-track="scene02">
+        <div class="cinema-sticky">
+          <div class="cinema-media-layer" data-scene-layer="scene02">
+            <picture>
+              <source media="(max-width: 768px)" srcset="./media/scene02-posters/poster-scene02-splice-800.webp" />
+              <img
+                class="cinema-poster"
+                src="./media/scene02-posters/poster-scene02-splice-1280.webp"
+                width="1280"
+                height="720"
+                alt="Pá-carregadeira concluindo curva lateral diante da pilha de minério antes da elevação hidráulica"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <canvas class="cinema-canvas" data-scene-canvas="scene02" aria-hidden="true"></canvas>
+            <div class="cinema-vignette cinema-vignette--scene02" aria-hidden="true"></div>
+            <div class="cinema-gridlines" aria-hidden="true"></div>
+          </div>
+
+          <div class="container cinema-hud">
+            <div class="hud-top-bar">
+              <span class="mono mono--industrial">CENA 02 // OPERAÇÃO E EQUIPAMENTOS</span>
+              <div class="scene-mode-switch" role="group" aria-label="Recorte da Cena 02">
+                <button type="button" class="mode-btn is-active" data-scene02-mode="continuity" aria-pressed="true">
+                  Continuidade (08s→12s)
+                </button>
+                <button type="button" class="mode-btn" data-scene02-mode="full" aria-pressed="false">
+                  Ciclo Completo (144f)
+                </button>
+              </div>
+            </div>
+
+            <div class="cinema-acts">
+              <div class="cinema-act is-active" data-scene02-act="0">
+                <span class="mono mono--gold act-kicker">02.1 // REDUÇÃO DE VELOCIDADE</span>
+                <h2 class="act-heading" id="operacao-title">Frenagem controlada em frente de descarga.</h2>
+                <p class="act-copy">
+                  A pá-carregadeira conclui a aproximação lateral, reduz a velocidade e alinha o eixo
+                  frontal diante da pilha mineral sob contraluz de fim de tarde.
+                </p>
+              </div>
+
+              <div class="cinema-act" data-scene02-act="1">
+                <span class="mono mono--industrial act-kicker">02.2 // ELEVAÇÃO HIDRÁULICA</span>
+                <h2 class="act-heading">Braço articulado em carga sob torque constante.</h2>
+                <p class="act-copy">
+                  O conjunto hidráulico ergue a caçamba carregada com estabilidade estrutural, mantendo
+                  equilíbrio entre tração dos pneus pesados e geometria de elevação.
+                </p>
+              </div>
+
+              <div class="cinema-act" data-scene02-act="2">
+                <span class="mono mono--gold act-kicker">02.3 // DESPEJO DE MINÉRIO</span>
+                <h2 class="act-heading">Descarga direta sobre a pilha de estocagem.</h2>
+                <p class="act-copy">
+                  O basculamento controlado libera o material rochoso com fluxo contínuo, fechando o
+                  ciclo operacional capturado sem cortes na sequência estendida.
+                </p>
+              </div>
+            </div>
+
+            <div class="hud-bottom-bar">
+              <div class="hud-metrics">
+                <span class="mono mono--gold" data-scene-phase="scene02">REDUÇÃO E POSICIONAMENTO</span>
+                <span class="mono" data-scene-counter="scene02">Q 01/49 • 7.92s</span>
+              </div>
+              <div class="scene-progress-rail" aria-hidden="true">
+                <div class="scene-progress-fill" data-scene-fill="scene02"></div>
+              </div>
+              <span class="mono">SINCRONIA REVERSÍVEL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mobile-scene-gallery" aria-label="Quadros-chave da Cena 02">
+          <figure class="mobile-scene-card">
+            <img
+              src="./media/scene02-posters/poster-scene02-action-960.webp"
+              width="960"
+              height="540"
+              alt="Elevação hidráulica da caçamba carregada de minério"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>
+              <span class="mono mono--industrial">CENA 02 // ELEVAÇÃO HIDRÁULICA</span> — Conjunto
+              Z-bar erguendo a caçamba carregada.
+            </figcaption>
+          </figure>
+          <figure class="mobile-scene-card">
+            <img
+              src="./media/scene02-posters/poster-scene02-dump-800.webp"
+              width="800"
+              height="450"
+              alt="Despejo de minério fragmentado pela caçamba da pá-carregadeira"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>
+              <span class="mono mono--gold">CENA 02 // DESPEJO DE MINÉRIO</span> — Basculamento final
+              sobre a pilha de rocha na frente operacional.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 3. ENGENHARIA E CAPACIDADE OPERACIONAL -->
+      <section class="editorial-section editorial-section--surface" id="engenharia" aria-labelledby="engenharia-title">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <span class="mono mono--industrial">03 // ENGENHARIA E CAPACIDADE OPERACIONAL</span>
+            <div class="section-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="intro-split" data-reveal>
+            <h2 class="section-heading" id="engenharia-title">
+              Disciplina de engenharia em cada elo da operação mineral.
+            </h2>
+            <p class="body">
+              A continuidade entre escavação, carregamento, transporte em bancada e disposição controlada
+              depende de planejamento geotécnico, disponibilidade mecânica e leitura constante do maciço.
+            </p>
+          </div>
+
+          <div class="engineering-grid">
+            <article class="eng-cell" data-reveal>
+              <div class="eng-cell-head">
+                <span class="mono mono--gold">ENG-01</span>
+                <span class="mono">PLANEJAMENTO DE CAVA</span>
+              </div>
+              <h3>Geometria de bancadas e acessos</h3>
+              <p>
+                Dimensionamento de rampas, largura de pistas e drenagem superficial para garantir ciclos
+                regulares de equipamentos pesados em diferentes condições de operação.
+              </p>
+            </article>
+
+            <article class="eng-cell" data-reveal>
+              <div class="eng-cell-head">
+                <span class="mono mono--gold">ENG-02</span>
+                <span class="mono">FROTA &amp; MANUTENÇÃO</span>
+              </div>
+              <h3>Confiabilidade hidráulica e estrutural</h3>
+              <p>
+                Rotinas preventivas em sistemas hidráulicos, articulações, pneus fora-de-estrada e
+                componentes de desgaste para preservar segurança e cadência operacional.
+              </p>
+            </article>
+
+            <article class="eng-cell" data-reveal>
+              <div class="eng-cell-head">
+                <span class="mono mono--gold">ENG-03</span>
+                <span class="mono">CONTROLE DE FRENTE</span>
+              </div>
+              <h3>Coordenação entre carga e pilha</h3>
+              <p>
+                Sincronização de frentes de lavra seletiva, segregação entre material mineralizado e
+                estéril e gestão organizada de pilhas de alimentação.
+              </p>
+            </article>
+
+            <article class="eng-cell" data-reveal>
+              <div class="eng-cell-head">
+                <span class="mono mono--gold">ENG-04</span>
+                <span class="mono">MONITORAMENTO</span>
+              </div>
+              <h3>Instrumentação geotécnica contínua</h3>
+              <p>
+                Acompanhamento técnico de estabilidade de taludes e comportamento do terreno, sustentando
+                decisões baseadas em dados de engenharia verificáveis.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. GEOLOGIA E VALORIZAÇÃO MINERAL -->
+      <section class="editorial-section" id="geologia" aria-labelledby="geologia-title">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <span class="mono mono--industrial">04 // GEOLOGIA E VALORIZAÇÃO MINERAL</span>
+            <div class="section-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="geology-layout">
+            <figure class="geology-visual" data-reveal>
+              <img
+                src="./media/scene02-posters/poster-scene02-dump-1280.webp"
+                width="1280"
+                height="720"
+                alt="Minério fragmentado sendo despejado pela pá-carregadeira sobre pilha rochosa sob luz dourada"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="geology-vein-accent" aria-hidden="true"></div>
+              <figcaption class="geology-caption">
+                <span class="mono mono--gold">REGISTRO OPERACIONAL // MATERIAL ROCHOSO</span>
+                <span>Movimentação e disposição de minério fragmentado na frente de lavra.</span>
+              </figcaption>
+            </figure>
+
+            <div data-reveal>
+              <h2 class="section-heading" id="geologia-title">
+                Do conhecimento geológico ao aproveitamento responsável do minério.
+              </h2>
+              <p class="lead">
+                Cada volume deslocado na cava responde a um modelo técnico de blocos que orienta
+                fragmentação, carregamento seletivo e alimentação estável das etapas seguintes.
+              </p>
+
+              <div class="geology-steps">
+                <article class="geo-step">
+                  <span class="mono mono--industrial">01</span>
+                  <div>
+                    <h3>Caracterização litológica</h3>
+                    <p>
+                      Mapeamento estrutural e amostragem sistemática para definir fronteiras entre
+                      rocha mineralizada e estéril antes da movimentação pesada.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="geo-step">
+                  <span class="mono mono--industrial">02</span>
+                  <div>
+                    <h3>Controle de granulometria</h3>
+                    <p>
+                      Desmonte calibrado para otimizar o enchimento de caçamba, reduzir retrabalho
+                      mecânico e preparar o fluxo para cominuição.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="geo-step">
+                  <span class="mono mono--industrial">03</span>
+                  <div>
+                    <h3>Rastreabilidade de lotes</h3>
+                    <p>
+                      Reconciliação técnica entre planejamento de curto prazo, pilha de homogeneização
+                      e controle analítico do processo.
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. SUSTENTABILIDADE E RESPONSABILIDADE -->
+      <section class="editorial-section editorial-section--surface" id="sustentabilidade" aria-labelledby="sustain-title">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <span class="mono mono--industrial">05 // SUSTENTABILIDADE E RESPONSABILIDADE</span>
+            <div class="section-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="intro-split" data-reveal>
+            <h2 class="section-heading" id="sustain-title">
+              Responsabilidade operacional integrada ao projeto desde o início.
+            </h2>
+            <p class="body">
+              Princípios conceituais de governança técnica, cuidado ambiental e prevenção de riscos
+              aplicados como critérios permanentes da engenharia mineral.
+            </p>
+          </div>
+
+          <div class="sustain-grid">
+            <article class="sustain-item" data-reveal>
+              <span class="mono mono--gold">01</span>
+              <h3>Gestão hídrica racional</h3>
+              <p>
+                Priorização de drenagem controlada, contenção de sedimentos e circuitos de recirculação
+                industrial para uso responsável da água.
+              </p>
+            </article>
+
+            <article class="sustain-item" data-reveal>
+              <span class="mono mono--gold">02</span>
+              <h3>Controle de poeira e ruído</h3>
+              <p>
+                Conservação de pistas de bancada, umectação planejada e monitoramento de emissões
+                particuladas nas frentes de movimentação.
+              </p>
+            </article>
+
+            <article class="sustain-item" data-reveal>
+              <span class="mono mono--gold">03</span>
+              <h3>Reabilitação progressiva</h3>
+              <p>
+                Reconformação topográfica e recuperação ambiental planejadas em paralelo ao avanço da
+                lavra, integradas ao plano de fechamento.
+              </p>
+            </article>
+
+            <article class="sustain-item" data-reveal>
+              <span class="mono mono--gold">04</span>
+              <h3>Segurança das pessoas</h3>
+              <p>
+                Protocolos rígidos de operação segura, sinalização de tráfego pesado, visibilidade
+                operacional e treinamento contínuo das equipes.
+              </p>
+            </article>
+          </div>
+
+          <aside class="transparency-banner" data-reveal aria-label="Declaração de marca demonstrativa">
+            <span class="mono mono--industrial">TRANSPARÊNCIA INSTITUCIONAL // DADOS DEMONSTRATIVOS</span>
+            <p>
+              A <strong>AURUM MINING</strong> é uma marca conceitual fictícia criada para demonstração
+              comercial de direção cinematográfica web. Nenhuma certificação externa, reserva mineral,
+              capacidade produtiva numérica ou licença ambiental real é declarada ou simulada nesta
+              página.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 6. ENCERRAMENTO INSTITUCIONAL E CONTATO -->
+      <section class="editorial-section" id="contato" aria-labelledby="contato-title">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <span class="mono mono--industrial">06 // ENCERRAMENTO INSTITUCIONAL E CONTATO</span>
+            <div class="section-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="contact-layout">
+            <div data-reveal>
+              <h2 class="section-heading" id="contato-title">
+                Canais institucionais e relacionamento técnico.
+              </h2>
+              <p class="lead">
+                Espaço preparado para demandas de fornecedores industriais, parcerias de engenharia e
+                contato comercial.
+              </p>
+
+              <dl class="contact-meta">
+                <div class="contact-meta-row">
+                  <dt class="mono">E-MAIL DEMONSTRATIVO</dt>
+                  <dd><a href="mailto:institucional@aurum-mining.example">institucional@aurum-mining.example</a></dd>
+                </div>
+                <div class="contact-meta-row">
+                  <dt class="mono">NATUREZA DO PROJETO</dt>
+                  <dd>Experiência institucional MASTER — marca demonstrativa fictícia</dd>
+                </div>
+                <div class="contact-meta-row">
+                  <dt class="mono">INTEGRAÇÃO DO FORMULÁRIO</dt>
+                  <dd>Validação local no navegador (sem envio a servidor externo)</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="contact-card" data-reveal>
+              <form class="contact-form" novalidate data-contact-form>
+                <div class="form-grid-2">
+                  <div class="field">
+                    <label for="f-nome">Nome completo *</label>
+                    <input id="f-nome" name="nome" type="text" required placeholder="Ex.: Ricardo Almeida" aria-describedby="e-nome" />
+                    <span class="field-err" id="e-nome" role="alert"></span>
+                  </div>
+                  <div class="field">
+                    <label for="f-org">Empresa ou organização *</label>
+                    <input id="f-org" name="organizacao" type="text" required placeholder="Ex.: Geotecnia Industrial" aria-describedby="e-org" />
+                    <span class="field-err" id="e-org" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="field">
+                    <label for="f-email">E-mail corporativo *</label>
+                    <input id="f-email" name="email" type="email" required placeholder="nome@empresa.com" aria-describedby="e-email" />
+                    <span class="field-err" id="e-email" role="alert"></span>
+                  </div>
+                  <div class="field">
+                    <label for="f-frente">Frente de interesse *</label>
+                    <select id="f-frente" name="frente" required aria-describedby="e-frente">
+                      <option value="">Selecione</option>
+                      <option value="Operações e Equipamentos">Operações e Equipamentos</option>
+                      <option value="Engenharia e Geologia">Engenharia e Geologia</option>
+                      <option value="Sustentabilidade Operacional">Sustentabilidade Operacional</option>
+                      <option value="Relações Institucionais">Relações Institucionais</option>
+                    </select>
+                    <span class="field-err" id="e-frente" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="f-msg">Mensagem *</label>
+                  <textarea id="f-msg" name="mensagem" rows="4" required placeholder="Descreva sua solicitação técnica ou institucional." aria-describedby="e-msg"></textarea>
+                  <span class="field-err" id="e-msg" role="alert"></span>
+                </div>
+
+                <div class="form-actions">
+                  <span class="mono">MODO DEMONSTRAÇÃO LOCAL</span>
+                  <button type="submit" class="btn btn--primary">
+                    <span>Validar e preparar contato</span>
+                  </button>
+                </div>
+
+                <div class="form-result" role="status" aria-live="polite" hidden data-form-result>
+                  <span class="mono mono--gold">RESUMO VALIDADO LOCALMENTE (SEM ENVIO EXTERNO)</span>
+                  <pre data-form-summary></pre>
+                  <div class="form-result-btns">
+                    <button type="button" class="btn btn--outline btn--sm" data-copy-btn>Copiar resumo</button>
+                    <a class="btn btn--outline btn--sm" href="#" data-mailto-btn>Abrir rascunho de e-mail</a>
+                    <button type="button" class="btn btn--outline btn--sm" data-reset-btn>Limpar</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- RODAPÉ INSTITUCIONAL -->
+    <footer class="site-footer" aria-label="Rodapé institucional">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="#hero" class="brand">
+              <svg width="30" height="30" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <polygon points="32,6 56,19.5 56,44.5 32,58 8,44.5 8,19.5" stroke="#E2AE36" stroke-width="2.4" />
+                <polygon points="32,15 47,45 40.5,45 32,27.5 23.5,45 17,45" fill="#F3F0EA" />
+                <rect x="25" y="38.5" width="14" height="3" fill="#E2AE36" />
+              </svg>
+              <span class="brand-wordmark">
+                <span class="brand-name">AURUM</span>
+                <span class="brand-sub">MINING</span>
+              </span>
+            </a>
+            <p class="body" style="margin-top: 1rem; font-size: 0.88rem;">
+              Experiência institucional cinematográfica integrando sequências sincronizadas ao scroll,
+              controle de memória LRU e direção visual industrial.
+            </p>
+          </div>
+
+          <div>
+            <span class="mono">SEÇÕES</span>
+            <ul class="footer-links">
+              <li><a href="#hero">A Máquina (Cena 01)</a></li>
+              <li><a href="#operacao">Operação &amp; Despejo (Cena 02)</a></li>
+              <li><a href="#engenharia">Engenharia Operacional</a></li>
+              <li><a href="#geologia">Geologia &amp; Valorização</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <span class="mono">INSTITUCIONAL</span>
+            <ul class="footer-links">
+              <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+              <li><a href="#contato">Contato Comercial</a></li>
+              <li><a href="#hero">Voltar ao topo</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p style="margin: 0;">
+            <strong>AURUM MINING</strong> — Marca demonstrativa fictícia (Yuri StudioPro.ia • MASTER V01).
+            Nenhum dado corporativo, reserva mineral ou certificação real é reivindicado.
+          </p>
+          <span class="mono mono--gold">AURUM MASTER // V01</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- TELEMETRIA QA (VISÍVEL SOMENTE COM ?qa=1) -->
+    <aside class="qa-hud" hidden data-qa-hud aria-label="Telemetria de QA">
+      <div class="qa-hud-title">AURUM QA TELEMETRY</div>
+      <pre style="margin: 0; white-space: pre-wrap;" data-qa-body></pre>
+    </aside>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

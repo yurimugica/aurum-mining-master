@@ -1,0 +1,16 @@
+{
+  "scene": "scene02",
+  "asset_id": "aurum-scene02-operation-144f-720p",
+  "width": 1280,
+  "height": 720,
+  "format": "webp",
+  "quality": 80,
+  "frame_count": 144,
+  "effective_fps": 12.0,
+  "duration_seconds": 12.0,
+  "total_bytes": 13575078,
+  "total_mb": 12.95,
+  "decoded_rgba_per_frame_mib": 3.52,
+  "decoded_rgba_lru20_mib": 70.3,
+  "pattern": "frame-%04d.webp"
+}

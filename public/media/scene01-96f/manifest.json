@@ -1,0 +1,16 @@
+{
+  "scene": "scene01",
+  "asset_id": "aurum-scene01-approach-96f-720p",
+  "width": 1280,
+  "height": 720,
+  "format": "webp",
+  "quality": 80,
+  "frame_count": 96,
+  "effective_fps": 12.0,
+  "duration_seconds": 8.0,
+  "total_bytes": 15478982,
+  "total_mb": 14.76,
+  "decoded_rgba_per_frame_mib": 3.52,
+  "decoded_rgba_lru20_mib": 70.3,
+  "pattern": "frame-%04d.webp"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "aurum-mining-master",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AURUM MINING MASTER — Experiência institucional cinematográfica com scrollytelling em duas sequências WebP, ImageBitmap e cache LRU.",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/preview.mjs --mode dev",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs --mode preview",
+    "check": "node scripts/build.mjs --verify-only"
+  }
+}
